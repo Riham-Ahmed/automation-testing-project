@@ -3,6 +3,7 @@ package pages;
 import base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import io.qameta.allure.Step;
 
 public class PIMPage extends BasePage {
 
@@ -38,7 +39,7 @@ public class PIMPage extends BasePage {
         super(driver);
     }
 
-
+    @Step("Open PIM module")
     public void clickPIM() {
 
         click(pimMenu);
@@ -50,7 +51,7 @@ public class PIMPage extends BasePage {
         click(employeeListMenu);
     }
 
-
+    @Step("Open Add Employee page")
     public void openAddEmployee() {
 
         click(addEmployeeMenu);

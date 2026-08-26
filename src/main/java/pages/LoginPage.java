@@ -3,6 +3,7 @@ package pages;
 import base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import io.qameta.allure.Step;
 
 public class LoginPage extends BasePage {
 
@@ -30,7 +31,7 @@ public class LoginPage extends BasePage {
         super(driver);
     }
 
-
+    @Step("Enter username: {username}")
     public LoginPage enterUsername(String username) {
 
         type(usernameField, username);
@@ -38,7 +39,7 @@ public class LoginPage extends BasePage {
         return this;
     }
 
-
+    @Step("Enter password")
     public LoginPage enterPassword(String password) {
 
         type(passwordField, password);
@@ -46,7 +47,7 @@ public class LoginPage extends BasePage {
         return this;
     }
 
-
+    @Step("Click Login")
     public void clickLogin() {
 
         click(loginButton);

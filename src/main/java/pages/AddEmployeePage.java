@@ -3,6 +3,7 @@ package pages;
 import base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import io.qameta.allure.Step;
 
 public class AddEmployeePage extends BasePage {
 
@@ -27,19 +28,19 @@ public class AddEmployeePage extends BasePage {
         super(driver);
     }
 
-
+    @Step("Enter employee first name: {firstName}")
     public void enterFirstName(String firstName) {
 
         type(firstNameField, firstName);
     }
 
-
+    @Step("Enter employee last name: {lastName}")
     public void enterLastName(String lastName) {
 
         type(lastNameField, lastName);
     }
 
-
+    @Step("Click Save")
     public void clickSave() {
 
         click(saveButton);
